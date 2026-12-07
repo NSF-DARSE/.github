@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://nsfdarse.org/">
+    <img src="darse.png" alt="DARSE Logo" width="250">
+  </a>
+</p>
 # DARSE - Democratizing Access to Research Software Engineering
 
 DARSE is an NSF-funded initiative led by the University of Delaware,
