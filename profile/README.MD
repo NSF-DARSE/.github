@@ -1,5 +1,5 @@
 <a href="https://nsfdarse.org/">
-  <img src="darse-banner.jpg" alt="DARSE - FinTech Innovation Hub" width="100%">
+  <img src="darse-banner-wide.jpg" alt="DARSE - FinTech Innovation Hub" width="100%">
 </a>
 
 # DARSE - Democratizing Access to Research Software Engineering
