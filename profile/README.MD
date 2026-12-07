@@ -1,6 +1,7 @@
 <a href="https://nsfdarse.org/">
   <img src="darse-banner.jpg" alt="DARSE - FinTech Innovation Hub" width="100%">
 </a>
+
 # DARSE - Democratizing Access to Research Software Engineering
 
 DARSE is an NSF-funded initiative led by the University of Delaware,
