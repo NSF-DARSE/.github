@@ -1,4 +1,4 @@
-# DARSE — Democratizing Access to Research Software Engineering
+# DARSE - Democratizing Access to Research Software Engineering
 
 DARSE is an NSF-funded initiative led by the University of Delaware,
 dedicated to advancing scientific research through research software
